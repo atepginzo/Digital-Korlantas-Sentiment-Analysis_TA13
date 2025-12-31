@@ -1,0 +1,11 @@
+streamlit
+pandas
+scikit-learn
+joblib
+Sastrawi
+matplotlib
+seaborn
+wordcloud
+plotly
+streamlit-lottie
+tqdm
